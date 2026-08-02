@@ -4,8 +4,8 @@
 Epoch: 1
 %endif
 Name: libbase
-Version: 1.1.3
-Release: 10.0%{?dist}
+Version: 1.1.6
+Release: 1%{?dist}
 Summary: JFree Base Services
 License: LGPLv2
 
@@ -40,7 +40,7 @@ Javadoc for %{name}.
 
 %prep
 %setup -q -c
-%patch0 -p1 -b .build
+%patch -P0 -p1 -b .build
 mkdir -p lib
 find . -name "*.jar" -exec rm -f {} \;
 build-jar-repository -s -p lib commons-logging-api
